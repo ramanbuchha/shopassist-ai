@@ -1,0 +1,62 @@
+[
+  {
+    "id": "doc_001",
+    "topic": "Shipping Policy",
+    "text": "ShopAssist offers standard and express shipping across India for eligible products. Standard shipping usually takes 4 to 7 business days, while express shipping usually takes 1 to 3 business days depending on the destination pin code. Shipping charges are displayed at checkout before payment. Orders above Rs. 999 qualify for free standard shipping. Orders are processed only on business days, excluding public holidays. Once an order is packed and dispatched, customers receive a tracking update by email or SMS. If a product is not serviceable to a particular location, the customer will be informed at checkout. Delivery timelines may be affected by weather, public holidays, operational delays, or courier restrictions. ShopAssist does not guarantee delivery on Sundays or local holidays unless mentioned for a special service."
+  },
+  {
+    "id": "doc_002",
+    "topic": "Delivery Timelines",
+    "text": "Delivery timelines depend on the customer location, selected shipping method, and product availability. Metro city orders are usually delivered faster than remote area orders. Standard shipping generally takes 4 to 7 business days, while express delivery generally takes 1 to 3 business days. Pre-order or made-to-order products may require extra handling time before dispatch. If multiple items in one order come from different warehouses, they may arrive separately. Business days do not include Sundays or public holidays. Customers can track shipment status through the order tracking page once the order is dispatched. In rare situations, unexpected courier delays can occur. If an order is significantly delayed, customers should contact support with their order ID for assistance. Delivery date estimates shown at checkout are approximate and not legally guaranteed delivery commitments."
+  },
+  {
+    "id": "doc_003",
+    "topic": "Return Policy",
+    "text": "Most products sold on ShopAssist are eligible for return within 7 days of delivery if they are unused, in original condition, and returned with original packaging, invoice, tags, and accessories. Some categories such as innerwear, perishables, personalized items, digital products, and hygiene-sensitive goods are non-returnable unless they are damaged or defective. To request a return, customers must initiate the return from their account order history or contact support. Return pickup is subject to service availability in the customer location. Returned products are inspected after pickup. If the item does not meet return conditions, the return may be rejected and the item may be sent back. Customers should avoid using the product after delivery if they may want to return it. Return eligibility rules are displayed on the product page where applicable."
+  },
+  {
+    "id": "doc_004",
+    "topic": "Refund Policy",
+    "text": "Refunds are processed after the returned item is received and passes quality inspection. For prepaid orders, the refund is usually credited to the original payment method within 5 to 7 business days after approval. For cash on delivery orders, customers may be asked to provide bank account details or UPI details to receive the refund. Shipping charges are generally non-refundable unless the return is due to an error by ShopAssist, such as a wrong or damaged item. If a cancellation is completed before shipment, the refund is usually initiated faster. Refund timelines may vary depending on bank processing time or payment gateway delays. Customers receive refund confirmation by email or SMS once initiated. If the refund is not received within the expected period, customers should contact support with the order ID and refund reference details."
+  },
+  {
+    "id": "doc_005",
+    "topic": "Cancellation Policy",
+    "text": "Customers can cancel an order before it is packed or shipped. Once an order has been shipped, cancellation may no longer be possible and the customer may need to use the return process after delivery if the product is return-eligible. Some fast-moving or seller-fulfilled products may enter packaging quickly, which reduces the cancellation window. If a cancellation request is accepted, the refund is initiated according to the payment mode used during purchase. If one item in a multi-item order is cancelled, the remaining items continue normally unless the customer cancels them separately. ShopAssist may also cancel an order in cases such as stock unavailability, payment failure, pricing error, or delivery restrictions. If ShopAssist cancels the order, the customer receives a full refund for the cancelled items."
+  },
+  {
+    "id": "doc_006",
+    "topic": "Payment Methods",
+    "text": "ShopAssist supports multiple payment methods to make checkout convenient for customers. Accepted payment methods include credit cards, debit cards, UPI, net banking, selected wallets, and cash on delivery for eligible pin codes and products. EMI options may be available on selected high-value products through supported banks or payment partners. All online payments are processed through secure payment gateways. Customers should ensure that billing details and OTP verification steps are completed correctly. In case of payment failure but money deduction, customers are advised to wait for an automatic reversal, which usually happens within 3 to 5 business days depending on the bank. If the order is not confirmed after payment, support should be contacted with payment proof and transaction reference number."
+  },
+  {
+    "id": "doc_007",
+    "topic": "Cash on Delivery Policy",
+    "text": "Cash on delivery, also called COD, is available only for selected products and serviceable pin codes. COD availability is shown at checkout after entering the delivery address. Some orders may require a small convenience fee for COD. For security and operational reasons, high-value orders, prepaid-only products, and some promotional items may not support COD. Customers should keep the exact payable amount ready at the time of delivery where possible. If a customer repeatedly places COD orders and refuses delivery, ShopAssist may restrict COD availability for that account in future purchases. Refunds for cancelled or returned COD orders are not given in cash. They are processed through bank transfer or UPI after the required details are collected from the customer."
+  },
+  {
+    "id": "doc_008",
+    "topic": "Warranty and Replacement",
+    "text": "Warranty terms depend on the product and brand. Some products come with a manufacturer warranty, while others may only have a replacement window provided by the seller. Warranty details are usually mentioned on the product page or in the product packaging. A replacement request for damaged, defective, missing, or wrong items should be raised within 48 hours of delivery unless a different timeline is specified for that product. Customers may be asked to upload photos, videos, or packaging images for verification. Replacement is subject to stock availability. If replacement stock is unavailable, a refund or alternate resolution may be provided depending on the case. Physical damage caused after delivery, normal wear and tear, or unauthorized repair is generally not covered under warranty or replacement policy."
+  },
+  {
+    "id": "doc_009",
+    "topic": "Order Tracking and Account Support",
+    "text": "Customers can track their orders by logging into their ShopAssist account and opening the order history section. Once an order is shipped, a tracking link and shipment ID are usually shown. Tracking statuses may include ordered, packed, shipped, out for delivery, delivered, return requested, picked up, and refunded. In some cases, status updates may take time to reflect due to courier sync delays. Customers who cannot access their account can use the registered email or mobile number to contact support for order assistance after verification. For security reasons, support may ask for order ID, phone number, or billing details before sharing order information. Customers should always keep their account password private and use only registered communication channels for account recovery."
+  },
+  {
+    "id": "doc_010",
+    "topic": "Customer Support and Escalation",
+    "text": "ShopAssist customer support helps with order issues, return requests, refund delays, account access, delivery concerns, and product-related policy questions. Customers should first use self-service options in their account where available. If the issue is unresolved, they can contact support by chat, email, or helpline. Standard support hours are 9 AM to 8 PM Monday to Saturday, excluding public holidays. For faster support, customers should keep their order ID, registered phone number, and issue details ready. If an issue is not resolved in the first interaction, it can be escalated to a senior support team. Escalation is generally reviewed within 24 to 48 business hours. Abusive language, fraudulent claims, or repeated misuse of support channels may lead to restricted service."
+  },
+  {
+    "id": "doc_011",
+    "topic": "Damaged or Wrong Product Policy",
+    "text": "If a customer receives a damaged, defective, missing, or wrong product, the issue should be reported within 48 hours of delivery unless a different timeline is shown on the product page. Customers may be required to provide clear photos of the product, packaging, shipping label, and invoice. In some cases, a short unboxing video may help speed up verification. Once the issue is validated, ShopAssist may offer replacement, refund, or another resolution depending on product availability and policy. Claims raised too late may be harder to verify and may be declined. Customers should not discard original packaging until the issue is resolved. The support team may schedule pickup or provide further instructions depending on the nature of the complaint."
+  },
+  {
+    "id": "doc_012",
+    "topic": "Exchange Policy",
+    "text": "Exchange is available only for selected products and sizes where the product page or seller policy explicitly allows it. Exchange requests must usually be raised within 7 days of delivery and the item must be unused, unwashed, and returned with original tags, packaging, invoice, and accessories. Exchange is subject to stock availability for the requested size or variant. If the requested replacement item is unavailable, the customer may be offered a return or refund where applicable. Certain categories such as innerwear, customized products, and hygiene-sensitive goods are not eligible for exchange unless defective. Customers should carefully review size charts, product details, and exchange eligibility before ordering. Exchange pickup and redelivery timelines may vary depending on location and courier serviceability."
+  }
+]
